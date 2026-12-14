@@ -21,7 +21,7 @@
 
 ---
 
-[本文](./Number-theory%26Combinatorics%26Polynomials.md)当前为第三版，共 $70695$ 个字符，阅读时间约为 $74$ 分钟。
+[本文](./Number-theory%26Combinatorics%26Polynomials.md)当前整文版本号为 v0.3.0，共 $70695$ 个字符，阅读时间约为 $74$ 分钟。
 
 ---
 
